@@ -1,0 +1,18 @@
+*{box-sizing:border-box;margin:0}html{scroll-behavior:smooth}body{font-family:Jost,sans-serif;background:#fff8f7;color:#5b454d;line-height:1.6}
+h1,h2,h3{font-family:"Cormorant Garamond",serif;font-weight:600;color:#7a4a5c}
+nav{position:sticky;top:0;z-index:10;background:rgba(255,248,247,.92);backdrop-filter:blur(10px);padding:14px 18px;display:flex;justify-content:space-between;align-items:center}
+.logo{letter-spacing:.25em;font-size:13px;color:#a35d78;font-weight:500}nav a{color:#7a4a5c;text-decoration:none;font-size:13px;margin-left:14px}
+section{padding:56px 20px;max-width:1000px;margin:auto;text-align:center}h2{font-size:38px;margin-bottom:10px}.sub{color:#b07a8d;letter-spacing:.2em;text-transform:uppercase;font-size:11px}
+.hero{padding-top:24px}.hero img{width:100%;height:62vh;object-fit:cover;border-radius:160px 160px 24px 24px}
+.hero h1{font-size:52px;line-height:1.05;margin:26px 0 10px;font-style:italic}
+.grid{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:26px}
+.card{border:0;background:#fff;border-radius:20px;overflow:hidden;box-shadow:0 10px 30px #f3d7de;cursor:pointer;text-align:center;padding:0;font:inherit;color:inherit}
+.card img,.work img{width:100%;aspect-ratio:1;object-fit:cover;display:block}.card span{display:block;padding:14px 6px;font-family:"Cormorant Garamond",serif;font-size:21px}
+.team{display:grid;gap:20px;margin-top:26px}.member{background:#fff;border-radius:24px;overflow:hidden;box-shadow:0 10px 30px #f3d7de;padding-bottom:22px}
+.member img{width:100%;aspect-ratio:4/3;object-fit:cover}.member h3{font-size:28px;margin-top:16px}.role{color:#b07a8d;letter-spacing:.15em;text-transform:uppercase;font-size:11px}
+.call{display:inline-block;margin-top:14px;padding:12px 30px;border-radius:999px;background:linear-gradient(135deg,#f4b8c8,#e58eac);color:#fff;text-decoration:none;letter-spacing:.08em}
+.insta{display:block;margin-top:10px;color:#a35d78}
+.work{display:grid;grid-template-columns:1fr 1fr;gap:10px;margin-top:24px}.work img{border-radius:16px}
+#gallery{display:none}.back{background:none;border:1px solid #e9b7c6;color:#a35d78;padding:10px 22px;border-radius:999px;font:inherit;cursor:pointer}
+footer{padding:30px;text-align:center;background:#fbeef2;letter-spacing:.2em;font-size:12px}
+@media(min-width:700px){.grid{grid-template-columns:repeat(3,1fr)}.team{grid-template-columns:repeat(3,1fr)}.work{grid-template-columns:repeat(3,1fr)}}
